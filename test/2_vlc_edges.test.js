@@ -162,7 +162,7 @@ describe("VLC play edges", () => {
 
         strictEqual("boolean" === typeof await vlc.isAvailable(), true);
 
-    }).timeout(20000);
+    });
 
     it("should read stdout from a successful play", async () => {
 
