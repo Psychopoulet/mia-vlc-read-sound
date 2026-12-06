@@ -18,7 +18,7 @@ describe("Mediator VLC read sound — init", () => {
 
     let descriptor = null;
 
-    before(async () => {
+    beforeAll(async () => {
         descriptor = await loadDescriptor();
     });
 
@@ -109,7 +109,7 @@ describe("Mediator VLC read sound — readSound", () => {
     let mediator = null;
     let playedSound = null;
 
-    before(async () => {
+    beforeAll(async () => {
         descriptor = await loadDescriptor();
     });
 
@@ -191,7 +191,7 @@ describe("Mediator VLC read sound — front files", () => {
     let descriptor = null;
     let mediator = null;
 
-    before(async () => {
+    beforeAll(async () => {
         descriptor = await loadDescriptor();
     });
 

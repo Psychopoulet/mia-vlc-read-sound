@@ -37,13 +37,13 @@ describe("VLC binary lookup edges", () => {
 
     let root = "";
 
-    before(async () => {
+    beforeAll(async () => {
 
         root = await mkdtemp(join(tmpdir(), "mia-vlc-"));
 
     });
 
-    after(async () => {
+    afterAll(async () => {
 
         await rm(root, {
             "force": true,
